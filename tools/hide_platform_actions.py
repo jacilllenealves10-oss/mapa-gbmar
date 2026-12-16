@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import re
 
-BASE_HASH = "d90c5b894ecd268b4ae61a72e7dcdcc5771438195165404fddda7efc556a1238"
+BASE_HASH = "eb7529ed0f96bba214cc10b2ca7d67f7be979264e95a7e337cacab4169aa51c3"
 SNAPSHOT_HASH = "b3f4840d6c0327c3d849fc692ce6de10421f2f2a63d4a7621de014fdacd77f93"
 RUNTIME_HASH = "9e3ede84b28aded3c7379b6e6a5611f0d95b9977eb0f781e279ceefabfcbd27e"
 STYLE = '''<style id="gbmar-public-actions">

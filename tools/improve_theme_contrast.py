@@ -5,7 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 
-BASE_HASH = '7f55e71ac4a5003a9f234cdc67ccbeab1df5431c011bcadce528431627f86d6f'
+BASE_HASH = '6a7c161932c9b23f57478adb9efdafc1b29cd64690d637e0f45d9ada1e41a29f'
 STYLE = '''<style id="gbmar-readable-themes">
 /* Primeiro acesso: Original claro. A opção Escuro continua disponível. */
 :root:not([data-app-appearance="dark"]):is(:not([data-app-theme]),[data-app-theme="original"]) {
